@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Problema 1 - Generador de Laberintos</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="panel sidebar" aria-label="Controles del generador">
+        <div>
+          <p class="eyebrow">Proyecto 2 IA</p>
+          <h1>Generador de laberintos</h1>
+        </div>
+
+        <div class="control-group">
+          <label for="algorithm">Algoritmo</label>
+          <select id="algorithm">
+            <option value="kruskal">Kruskal</option>
+            <option value="prim">Prim</option>
+          </select>
+        </div>
+
+        <div class="inline-controls">
+          <div class="control-group">
+            <label for="rows">Filas</label>
+            <input id="rows" type="number" min="5" max="60" value="20" />
+          </div>
+          <div class="control-group">
+            <label for="cols">Columnas</label>
+            <input id="cols" type="number" min="5" max="80" value="30" />
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label for="speed">Velocidad</label>
+          <input id="speed" type="range" min="1" max="100" value="55" />
+        </div>
+
+        <div class="button-row">
+          <button id="loadBtn" type="button">Cargar JSON</button>
+          <button id="generateBtn" type="button">Generar JSON</button>
+          <button id="playBtn" type="button">Animar</button>
+        </div>
+
+        <button id="pauseBtn" class="secondary-button" type="button">Pausar</button>
+
+        <dl class="stats">
+          <div>
+            <dt>Algoritmo</dt>
+            <dd id="statAlgorithm">Kruskal</dd>
+          </div>
+          <div>
+            <dt>Dimensiones</dt>
+            <dd id="statSize">20 x 30</dd>
+          </div>
+          <div>
+            <dt>Pasos</dt>
+            <dd id="statSteps">0 / 0</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="workspace" aria-label="Visualizacion del laberinto">
+        <div class="toolbar">
+          <div>
+            <h2 id="mazeTitle">Kruskal</h2>
+            <p id="mazeSubtitle">Conecta componentes evitando ciclos.</p>
+          </div>
+          <span id="statusPill" class="status-pill">Listo</span>
+        </div>
+
+        <div class="canvas-wrap">
+          <canvas id="mazeCanvas" width="900" height="640"></canvas>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
