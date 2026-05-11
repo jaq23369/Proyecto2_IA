@@ -350,7 +350,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--rows", type=int, default=45, help="Filas de cada laberinto.")
     parser.add_argument("--cols", type=int, default=55, help="Columnas de cada laberinto.")
     parser.add_argument("--mazes", type=int, default=25, help="Escenarios por generador.")
-    parser.add_argument("--seed", type=int, default=2026, help="Semilla base reproducible.")
+    parser.add_argument("--seed", type=int, default=2005, help="Semilla base reproducible.")
     parser.add_argument(
         "--generator",
         choices=["prim", "kruskal", "both"],

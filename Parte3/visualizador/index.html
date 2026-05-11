@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Problema 3 - Comparacion de busquedas</title>
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=2" />
   </head>
   <body>
     <main class="app-shell">
@@ -37,6 +37,16 @@
         <div class="control-group">
           <label for="scenarioSelect">Escenario</label>
           <select id="scenarioSelect"></select>
+        </div>
+
+        <div class="control-group">
+          <label for="algorithmSelect">Replay</label>
+          <select id="algorithmSelect">
+            <option value="astar">A*</option>
+            <option value="bfs">BFS</option>
+            <option value="dfs">DFS</option>
+            <option value="ucs">UCS</option>
+          </select>
         </div>
       </section>
 
@@ -88,9 +98,62 @@
             <tbody id="scenarioBody"></tbody>
           </table>
         </div>
+
+        <section class="replay-section" aria-label="Animacion del escenario seleccionado">
+          <div class="replay-header">
+            <div>
+              <h2>Replay del escenario</h2>
+              <p id="replayStatus">Selecciona un escenario para preparar la animacion.</p>
+            </div>
+            <div class="replay-actions">
+              <button id="playBtn" type="button">Reproducir</button>
+              <button id="resetBtn" type="button" class="secondary">Reiniciar</button>
+            </div>
+          </div>
+
+          <div class="replay-layout">
+            <canvas id="mazeCanvas" width="880" height="720" aria-label="Laberinto animado"></canvas>
+
+            <aside class="replay-panel" aria-label="Metricas del replay">
+              <dl class="metric-grid">
+                <div>
+                  <dt>Algoritmo</dt>
+                  <dd id="replayAlgorithm">-</dd>
+                </div>
+                <div>
+                  <dt>Ranking</dt>
+                  <dd id="replayRank">-</dd>
+                </div>
+                <div>
+                  <dt>Nodos</dt>
+                  <dd id="replayNodes">-</dd>
+                </div>
+                <div>
+                  <dt>Pasos</dt>
+                  <dd id="replaySteps">-</dd>
+                </div>
+                <div>
+                  <dt>Tiempo CPU</dt>
+                  <dd id="replayTime">-</dd>
+                </div>
+              </dl>
+
+              <label class="speed-control" for="speedRange">
+                Velocidad
+                <input id="speedRange" type="range" min="1" max="8" value="4" />
+              </label>
+
+              <div class="legend" aria-label="Leyenda">
+                <span><i class="legend-start"></i>Inicio</span>
+                <span><i class="legend-end"></i>Meta</span>
+                <span><i class="legend-path"></i>Camino</span>
+              </div>
+            </aside>
+          </div>
+        </section>
       </section>
     </main>
 
-    <script src="app.js"></script>
+    <script src="app.js?v=2"></script>
   </body>
 </html>
