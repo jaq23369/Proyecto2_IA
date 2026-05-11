@@ -1,0 +1,1446 @@
+{
+  "config": {
+    "rows": 45,
+    "cols": 55,
+    "mazes_per_generator": 25,
+    "total_scenarios": 25,
+    "seed": 2026,
+    "generator": "prim",
+    "min_distance": 10,
+    "algorithms": [
+      "bfs",
+      "dfs",
+      "ucs",
+      "astar"
+    ],
+    "ranking_criteria": [
+      "solucion encontrada",
+      "menor longitud de camino",
+      "menos nodos explorados",
+      "menor tiempo"
+    ]
+  },
+  "summary": [
+    {
+      "algorithm": "astar",
+      "scenarios": 25,
+      "found": 25,
+      "avg_rank": 1.28,
+      "avg_nodes_explored": 586.28,
+      "avg_path_steps": 69.52,
+      "avg_time_ms": 1.2662,
+      "best_rank_count": 18,
+      "overall_rank": 1
+    },
+    {
+      "algorithm": "bfs",
+      "scenarios": 25,
+      "found": 25,
+      "avg_rank": 2.56,
+      "avg_nodes_explored": 1465.6,
+      "avg_path_steps": 69.52,
+      "avg_time_ms": 1.6383,
+      "best_rank_count": 0,
+      "overall_rank": 2
+    },
+    {
+      "algorithm": "dfs",
+      "scenarios": 25,
+      "found": 25,
+      "avg_rank": 2.6,
+      "avg_nodes_explored": 1285.2,
+      "avg_path_steps": 69.52,
+      "avg_time_ms": 1.5973,
+      "best_rank_count": 7,
+      "overall_rank": 3
+    },
+    {
+      "algorithm": "ucs",
+      "scenarios": 25,
+      "found": 25,
+      "avg_rank": 3.56,
+      "avg_nodes_explored": 1465.6,
+      "avg_path_steps": 69.52,
+      "avg_time_ms": 2.6221,
+      "best_rank_count": 0,
+      "overall_rank": 4
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario": 1,
+      "generator": "prim",
+      "maze_seed": 2123,
+      "maze_file": "Parte3/salida/escenarios/escenario_001_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        42,
+        4
+      ],
+      "end": [
+        14,
+        10
+      ],
+      "manhattan_distance": 34,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 1905,
+          "path_cells": 147,
+          "path_steps": 146,
+          "time_ms": 2.1887,
+          "rank": 3
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 1174,
+          "path_cells": 147,
+          "path_steps": 146,
+          "time_ms": 1.6152,
+          "rank": 2
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 1905,
+          "path_cells": 147,
+          "path_steps": 146,
+          "time_ms": 3.3552,
+          "rank": 4
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 1099,
+          "path_cells": 147,
+          "path_steps": 146,
+          "time_ms": 2.028,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 2,
+      "generator": "prim",
+      "maze_seed": 2220,
+      "maze_file": "Parte3/salida/escenarios/escenario_002_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        21,
+        30
+      ],
+      "end": [
+        1,
+        42
+      ],
+      "manhattan_distance": 32,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 2394,
+          "path_cells": 97,
+          "path_steps": 96,
+          "time_ms": 2.7284,
+          "rank": 3
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 854,
+          "path_cells": 97,
+          "path_steps": 96,
+          "time_ms": 1.0449,
+          "rank": 1
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 2394,
+          "path_cells": 97,
+          "path_steps": 96,
+          "time_ms": 4.516,
+          "rank": 4
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 1293,
+          "path_cells": 97,
+          "path_steps": 96,
+          "time_ms": 3.8756,
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "scenario": 3,
+      "generator": "prim",
+      "maze_seed": 2317,
+      "maze_file": "Parte3/salida/escenarios/escenario_003_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        33,
+        0
+      ],
+      "end": [
+        22,
+        28
+      ],
+      "manhattan_distance": 39,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 1048,
+          "path_cells": 54,
+          "path_steps": 53,
+          "time_ms": 1.3373,
+          "rank": 2
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 1134,
+          "path_cells": 54,
+          "path_steps": 53,
+          "time_ms": 1.2672,
+          "rank": 4
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 1048,
+          "path_cells": 54,
+          "path_steps": 53,
+          "time_ms": 1.6741,
+          "rank": 3
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 295,
+          "path_cells": 54,
+          "path_steps": 53,
+          "time_ms": 0.5251,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 4,
+      "generator": "prim",
+      "maze_seed": 2414,
+      "maze_file": "Parte3/salida/escenarios/escenario_004_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        12,
+        34
+      ],
+      "end": [
+        34,
+        13
+      ],
+      "manhattan_distance": 43,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 2156,
+          "path_cells": 54,
+          "path_steps": 53,
+          "time_ms": 2.3538,
+          "rank": 3
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 1806,
+          "path_cells": 54,
+          "path_steps": 53,
+          "time_ms": 2.4921,
+          "rank": 2
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 2156,
+          "path_cells": 54,
+          "path_steps": 53,
+          "time_ms": 3.5109,
+          "rank": 4
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 606,
+          "path_cells": 54,
+          "path_steps": 53,
+          "time_ms": 1.2935,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 5,
+      "generator": "prim",
+      "maze_seed": 2511,
+      "maze_file": "Parte3/salida/escenarios/escenario_005_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        36,
+        27
+      ],
+      "end": [
+        0,
+        36
+      ],
+      "manhattan_distance": 45,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 1334,
+          "path_cells": 88,
+          "path_steps": 87,
+          "time_ms": 1.3599,
+          "rank": 3
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 358,
+          "path_cells": 88,
+          "path_steps": 87,
+          "time_ms": 0.4852,
+          "rank": 1
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 1334,
+          "path_cells": 88,
+          "path_steps": 87,
+          "time_ms": 2.3659,
+          "rank": 4
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 692,
+          "path_cells": 88,
+          "path_steps": 87,
+          "time_ms": 1.2433,
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "scenario": 6,
+      "generator": "prim",
+      "maze_seed": 2608,
+      "maze_file": "Parte3/salida/escenarios/escenario_006_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        28,
+        47
+      ],
+      "end": [
+        16,
+        44
+      ],
+      "manhattan_distance": 15,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 612,
+          "path_cells": 50,
+          "path_steps": 49,
+          "time_ms": 0.6737,
+          "rank": 3
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 436,
+          "path_cells": 50,
+          "path_steps": 49,
+          "time_ms": 0.4865,
+          "rank": 2
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 612,
+          "path_cells": 50,
+          "path_steps": 49,
+          "time_ms": 0.9569,
+          "rank": 4
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 377,
+          "path_cells": 50,
+          "path_steps": 49,
+          "time_ms": 0.7007,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 7,
+      "generator": "prim",
+      "maze_seed": 2705,
+      "maze_file": "Parte3/salida/escenarios/escenario_007_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        40,
+        19
+      ],
+      "end": [
+        29,
+        29
+      ],
+      "manhattan_distance": 21,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 1291,
+          "path_cells": 74,
+          "path_steps": 73,
+          "time_ms": 1.3371,
+          "rank": 2
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 1817,
+          "path_cells": 74,
+          "path_steps": 73,
+          "time_ms": 2.3942,
+          "rank": 4
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 1291,
+          "path_cells": 74,
+          "path_steps": 73,
+          "time_ms": 2.1805,
+          "rank": 3
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 499,
+          "path_cells": 74,
+          "path_steps": 73,
+          "time_ms": 0.8628,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 8,
+      "generator": "prim",
+      "maze_seed": 2802,
+      "maze_file": "Parte3/salida/escenarios/escenario_008_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        1,
+        20
+      ],
+      "end": [
+        43,
+        22
+      ],
+      "manhattan_distance": 44,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 1797,
+          "path_cells": 69,
+          "path_steps": 68,
+          "time_ms": 1.9368,
+          "rank": 3
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 1631,
+          "path_cells": 69,
+          "path_steps": 68,
+          "time_ms": 2.1672,
+          "rank": 2
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 1797,
+          "path_cells": 69,
+          "path_steps": 68,
+          "time_ms": 3.0267,
+          "rank": 4
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 572,
+          "path_cells": 69,
+          "path_steps": 68,
+          "time_ms": 1.0285,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 9,
+      "generator": "prim",
+      "maze_seed": 2899,
+      "maze_file": "Parte3/salida/escenarios/escenario_009_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        6,
+        7
+      ],
+      "end": [
+        35,
+        41
+      ],
+      "manhattan_distance": 63,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 742,
+          "path_cells": 68,
+          "path_steps": 67,
+          "time_ms": 0.8002,
+          "rank": 2
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 1355,
+          "path_cells": 68,
+          "path_steps": 67,
+          "time_ms": 1.6126,
+          "rank": 4
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 742,
+          "path_cells": 68,
+          "path_steps": 67,
+          "time_ms": 1.5735,
+          "rank": 3
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 168,
+          "path_cells": 68,
+          "path_steps": 67,
+          "time_ms": 0.3274,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 10,
+      "generator": "prim",
+      "maze_seed": 2996,
+      "maze_file": "Parte3/salida/escenarios/escenario_010_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        32,
+        21
+      ],
+      "end": [
+        26,
+        25
+      ],
+      "manhattan_distance": 10,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 72,
+          "path_cells": 11,
+          "path_steps": 10,
+          "time_ms": 0.0793,
+          "rank": 2
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 2275,
+          "path_cells": 11,
+          "path_steps": 10,
+          "time_ms": 2.6011,
+          "rank": 4
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 72,
+          "path_cells": 11,
+          "path_steps": 10,
+          "time_ms": 0.1145,
+          "rank": 3
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 24,
+          "path_cells": 11,
+          "path_steps": 10,
+          "time_ms": 0.049,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 11,
+      "generator": "prim",
+      "maze_seed": 3093,
+      "maze_file": "Parte3/salida/escenarios/escenario_011_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        17,
+        7
+      ],
+      "end": [
+        35,
+        46
+      ],
+      "manhattan_distance": 57,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 973,
+          "path_cells": 70,
+          "path_steps": 69,
+          "time_ms": 0.977,
+          "rank": 3
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 936,
+          "path_cells": 70,
+          "path_steps": 69,
+          "time_ms": 1.142,
+          "rank": 2
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 973,
+          "path_cells": 70,
+          "path_steps": 69,
+          "time_ms": 1.6636,
+          "rank": 4
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 339,
+          "path_cells": 70,
+          "path_steps": 69,
+          "time_ms": 0.9121,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 12,
+      "generator": "prim",
+      "maze_seed": 3190,
+      "maze_file": "Parte3/salida/escenarios/escenario_012_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        10,
+        48
+      ],
+      "end": [
+        38,
+        30
+      ],
+      "manhattan_distance": 46,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 1780,
+          "path_cells": 59,
+          "path_steps": 58,
+          "time_ms": 1.8083,
+          "rank": 2
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 1999,
+          "path_cells": 59,
+          "path_steps": 58,
+          "time_ms": 2.2245,
+          "rank": 4
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 1780,
+          "path_cells": 59,
+          "path_steps": 58,
+          "time_ms": 3.1464,
+          "rank": 3
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 765,
+          "path_cells": 59,
+          "path_steps": 58,
+          "time_ms": 1.8262,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 13,
+      "generator": "prim",
+      "maze_seed": 3287,
+      "maze_file": "Parte3/salida/escenarios/escenario_013_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        8,
+        51
+      ],
+      "end": [
+        2,
+        21
+      ],
+      "manhattan_distance": 36,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 2324,
+          "path_cells": 117,
+          "path_steps": 116,
+          "time_ms": 2.3026,
+          "rank": 3
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 877,
+          "path_cells": 117,
+          "path_steps": 116,
+          "time_ms": 1.0642,
+          "rank": 1
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 2324,
+          "path_cells": 117,
+          "path_steps": 116,
+          "time_ms": 4.3432,
+          "rank": 4
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 1142,
+          "path_cells": 117,
+          "path_steps": 116,
+          "time_ms": 2.1683,
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "scenario": 14,
+      "generator": "prim",
+      "maze_seed": 3384,
+      "maze_file": "Parte3/salida/escenarios/escenario_014_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        32,
+        10
+      ],
+      "end": [
+        8,
+        47
+      ],
+      "manhattan_distance": 61,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 2290,
+          "path_cells": 94,
+          "path_steps": 93,
+          "time_ms": 2.2374,
+          "rank": 3
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 886,
+          "path_cells": 94,
+          "path_steps": 93,
+          "time_ms": 1.065,
+          "rank": 1
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 2290,
+          "path_cells": 94,
+          "path_steps": 93,
+          "time_ms": 4.2988,
+          "rank": 4
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 1313,
+          "path_cells": 94,
+          "path_steps": 93,
+          "time_ms": 2.4227,
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "scenario": 15,
+      "generator": "prim",
+      "maze_seed": 3481,
+      "maze_file": "Parte3/salida/escenarios/escenario_015_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        23,
+        48
+      ],
+      "end": [
+        25,
+        26
+      ],
+      "manhattan_distance": 24,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 1117,
+          "path_cells": 49,
+          "path_steps": 48,
+          "time_ms": 1.1812,
+          "rank": 2
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 1351,
+          "path_cells": 49,
+          "path_steps": 48,
+          "time_ms": 1.6938,
+          "rank": 4
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 1117,
+          "path_cells": 49,
+          "path_steps": 48,
+          "time_ms": 2.2432,
+          "rank": 3
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 279,
+          "path_cells": 49,
+          "path_steps": 48,
+          "time_ms": 0.4921,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 16,
+      "generator": "prim",
+      "maze_seed": 3578,
+      "maze_file": "Parte3/salida/escenarios/escenario_016_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        13,
+        33
+      ],
+      "end": [
+        29,
+        14
+      ],
+      "manhattan_distance": 35,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 830,
+          "path_cells": 48,
+          "path_steps": 47,
+          "time_ms": 0.8279,
+          "rank": 2
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 2131,
+          "path_cells": 48,
+          "path_steps": 47,
+          "time_ms": 2.4559,
+          "rank": 4
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 830,
+          "path_cells": 48,
+          "path_steps": 47,
+          "time_ms": 1.6703,
+          "rank": 3
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 156,
+          "path_cells": 48,
+          "path_steps": 47,
+          "time_ms": 0.3052,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 17,
+      "generator": "prim",
+      "maze_seed": 3675,
+      "maze_file": "Parte3/salida/escenarios/escenario_017_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        43,
+        21
+      ],
+      "end": [
+        17,
+        11
+      ],
+      "manhattan_distance": 36,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 2333,
+          "path_cells": 121,
+          "path_steps": 120,
+          "time_ms": 2.8538,
+          "rank": 3
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 1567,
+          "path_cells": 121,
+          "path_steps": 120,
+          "time_ms": 1.7696,
+          "rank": 1
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 2333,
+          "path_cells": 121,
+          "path_steps": 120,
+          "time_ms": 4.8815,
+          "rank": 4
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 1759,
+          "path_cells": 121,
+          "path_steps": 120,
+          "time_ms": 3.7148,
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "scenario": 18,
+      "generator": "prim",
+      "maze_seed": 3772,
+      "maze_file": "Parte3/salida/escenarios/escenario_018_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        12,
+        54
+      ],
+      "end": [
+        37,
+        8
+      ],
+      "manhattan_distance": 71,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 2262,
+          "path_cells": 80,
+          "path_steps": 79,
+          "time_ms": 2.4522,
+          "rank": 3
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 1339,
+          "path_cells": 80,
+          "path_steps": 79,
+          "time_ms": 2.0082,
+          "rank": 2
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 2262,
+          "path_cells": 80,
+          "path_steps": 79,
+          "time_ms": 4.0053,
+          "rank": 4
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 798,
+          "path_cells": 80,
+          "path_steps": 79,
+          "time_ms": 2.2233,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 19,
+      "generator": "prim",
+      "maze_seed": 3869,
+      "maze_file": "Parte3/salida/escenarios/escenario_019_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        2,
+        33
+      ],
+      "end": [
+        5,
+        13
+      ],
+      "manhattan_distance": 23,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 1602,
+          "path_cells": 70,
+          "path_steps": 69,
+          "time_ms": 2.1843,
+          "rank": 2
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 1703,
+          "path_cells": 70,
+          "path_steps": 69,
+          "time_ms": 2.0104,
+          "rank": 4
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 1602,
+          "path_cells": 70,
+          "path_steps": 69,
+          "time_ms": 2.8177,
+          "rank": 3
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 663,
+          "path_cells": 70,
+          "path_steps": 69,
+          "time_ms": 2.108,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 20,
+      "generator": "prim",
+      "maze_seed": 3966,
+      "maze_file": "Parte3/salida/escenarios/escenario_020_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        25,
+        42
+      ],
+      "end": [
+        2,
+        51
+      ],
+      "manhattan_distance": 32,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 1479,
+          "path_cells": 77,
+          "path_steps": 76,
+          "time_ms": 1.5971,
+          "rank": 3
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 215,
+          "path_cells": 77,
+          "path_steps": 76,
+          "time_ms": 0.2649,
+          "rank": 1
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 1479,
+          "path_cells": 77,
+          "path_steps": 76,
+          "time_ms": 2.3567,
+          "rank": 4
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 271,
+          "path_cells": 77,
+          "path_steps": 76,
+          "time_ms": 0.4593,
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "scenario": 21,
+      "generator": "prim",
+      "maze_seed": 4063,
+      "maze_file": "Parte3/salida/escenarios/escenario_021_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        27,
+        36
+      ],
+      "end": [
+        41,
+        21
+      ],
+      "manhattan_distance": 29,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 1728,
+          "path_cells": 50,
+          "path_steps": 49,
+          "time_ms": 2.6536,
+          "rank": 2
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 1930,
+          "path_cells": 50,
+          "path_steps": 49,
+          "time_ms": 2.5598,
+          "rank": 4
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 1728,
+          "path_cells": 50,
+          "path_steps": 49,
+          "time_ms": 2.833,
+          "rank": 3
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 331,
+          "path_cells": 50,
+          "path_steps": 49,
+          "time_ms": 0.7773,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 22,
+      "generator": "prim",
+      "maze_seed": 4160,
+      "maze_file": "Parte3/salida/escenarios/escenario_022_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        20,
+        2
+      ],
+      "end": [
+        36,
+        25
+      ],
+      "manhattan_distance": 39,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 1235,
+          "path_cells": 86,
+          "path_steps": 85,
+          "time_ms": 1.5912,
+          "rank": 2
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 2231,
+          "path_cells": 86,
+          "path_steps": 85,
+          "time_ms": 2.8619,
+          "rank": 4
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 1235,
+          "path_cells": 86,
+          "path_steps": 85,
+          "time_ms": 2.0273,
+          "rank": 3
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 636,
+          "path_cells": 86,
+          "path_steps": 85,
+          "time_ms": 1.2325,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 23,
+      "generator": "prim",
+      "maze_seed": 4257,
+      "maze_file": "Parte3/salida/escenarios/escenario_023_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        32,
+        21
+      ],
+      "end": [
+        21,
+        41
+      ],
+      "manhattan_distance": 31,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 1724,
+          "path_cells": 62,
+          "path_steps": 61,
+          "time_ms": 1.903,
+          "rank": 3
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 744,
+          "path_cells": 62,
+          "path_steps": 61,
+          "time_ms": 0.9217,
+          "rank": 2
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 1724,
+          "path_cells": 62,
+          "path_steps": 61,
+          "time_ms": 3.0995,
+          "rank": 4
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 333,
+          "path_cells": 62,
+          "path_steps": 61,
+          "time_ms": 0.621,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 24,
+      "generator": "prim",
+      "maze_seed": 4354,
+      "maze_file": "Parte3/salida/escenarios/escenario_024_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        22,
+        7
+      ],
+      "end": [
+        30,
+        35
+      ],
+      "manhattan_distance": 36,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 1180,
+          "path_cells": 41,
+          "path_steps": 40,
+          "time_ms": 1.1501,
+          "rank": 2
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 1277,
+          "path_cells": 41,
+          "path_steps": 40,
+          "time_ms": 1.6004,
+          "rank": 4
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 1180,
+          "path_cells": 41,
+          "path_steps": 40,
+          "time_ms": 2.1089,
+          "rank": 3
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 136,
+          "path_cells": 41,
+          "path_steps": 40,
+          "time_ms": 0.262,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "scenario": 25,
+      "generator": "prim",
+      "maze_seed": 4451,
+      "maze_file": "Parte3/salida/escenarios/escenario_025_prim.json",
+      "rows": 45,
+      "cols": 55,
+      "start": [
+        24,
+        39
+      ],
+      "end": [
+        25,
+        50
+      ],
+      "manhattan_distance": 12,
+      "results": [
+        {
+          "algorithm": "bfs",
+          "found": true,
+          "nodes_explored": 432,
+          "path_cells": 27,
+          "path_steps": 26,
+          "time_ms": 0.4428,
+          "rank": 3
+        },
+        {
+          "algorithm": "dfs",
+          "found": true,
+          "nodes_explored": 104,
+          "path_cells": 27,
+          "path_steps": 26,
+          "time_ms": 0.1238,
+          "rank": 1
+        },
+        {
+          "algorithm": "ucs",
+          "found": true,
+          "nodes_explored": 432,
+          "path_cells": 27,
+          "path_steps": 26,
+          "time_ms": 0.7833,
+          "rank": 4
+        },
+        {
+          "algorithm": "astar",
+          "found": true,
+          "nodes_explored": 111,
+          "path_cells": 27,
+          "path_steps": 26,
+          "time_ms": 0.1955,
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}

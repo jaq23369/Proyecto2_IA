@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Problema 3 - Comparacion de busquedas</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="sidebar" aria-label="Resumen de comparacion">
+        <div>
+          <p class="eyebrow">Proyecto 2 IA</p>
+          <h1>Comparacion</h1>
+          <p class="intro">BFS, DFS, UCS y A* en multiples laberintos aleatorios.</p>
+        </div>
+
+        <dl class="stats">
+          <div>
+            <dt>Escenarios</dt>
+            <dd id="statScenarios">-</dd>
+          </div>
+          <div>
+            <dt>Dimensiones</dt>
+            <dd id="statSize">-</dd>
+          </div>
+          <div>
+            <dt>Generador</dt>
+            <dd id="statGenerator">-</dd>
+          </div>
+          <div>
+            <dt>Semilla</dt>
+            <dd id="statSeed">-</dd>
+          </div>
+        </dl>
+
+        <div class="control-group">
+          <label for="scenarioSelect">Escenario</label>
+          <select id="scenarioSelect"></select>
+        </div>
+      </section>
+
+      <section class="workspace" aria-label="Resultados comparativos">
+        <div class="toolbar">
+          <div>
+            <h2>Ranking promedio</h2>
+            <p id="statusText">Cargando resultados...</p>
+          </div>
+          <button id="reloadBtn" type="button">Actualizar</button>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Algoritmo</th>
+                <th>Rank prom.</th>
+                <th>Nodos prom.</th>
+                <th>Pasos prom.</th>
+                <th>Tiempo prom.</th>
+                <th>1er lugar</th>
+              </tr>
+            </thead>
+            <tbody id="summaryBody"></tbody>
+          </table>
+        </div>
+
+        <div class="scenario-header">
+          <div>
+            <h2 id="scenarioTitle">Escenario</h2>
+            <p id="scenarioMeta">-</p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Algoritmo</th>
+                <th>Solucion</th>
+                <th>Nodos</th>
+                <th>Pasos</th>
+                <th>Tiempo</th>
+              </tr>
+            </thead>
+            <tbody id="scenarioBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
